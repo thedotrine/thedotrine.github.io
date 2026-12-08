@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dotrine</title>
+<meta name="claude:search" content="One-page website for Dotrine, a daily idea brand: an animated dot-and-ring mark, the line 'A clearer state of mind', a three-part explainer of the name and the daily format, a countdown of the first twelve days and a link to the Instagram account. Paper, ink and terracotta, set in a book serif. A landing page or coming-soon site.">
+<meta name="description" content="Dotrine: one simple idea a day on focus, discipline and stillness, drawn as simply as possible. Starts 1 January on Instagram @thedotrine.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, sparse, sure. IDEA: a printed card from a small press, one dot pressed into paper.
+   PICTURE: the Dotrine mark drawing itself, large. COLOUR: paper, ink, one terracotta dot.
+   TYPE: Newsreader (italic for lines), Plex Mono for small labels. LAYOUT: centred, generous air, one column of ideas. */
+:root{color-scheme:light dark;--bg:light-dark(#F6F1E8,#221D16);--ink:light-dark(#221D16,#F6F1E8);--mute:light-dark(#6B6155,#9C9184);--line:light-dark(#C9BEAD,#4A4239);--dot:#B4592F;--card:light-dark(#EFE8DC,#2A241C)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Newsreader',Georgia,serif;overflow-x:clip}
+a{color:inherit}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.stop{color:var(--dot)}
+.band{padding:clamp(40px,7vw,96px) max(6vw,20px)}
+.wrap{max-width:1080px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;border:1.5px solid var(--ink);font:500 14px/1 'IBM Plex Mono',monospace;letter-spacing:.06em;text-decoration:none;cursor:pointer;background:transparent;color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:focus-visible{outline:2px solid var(--dot);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px max(6vw,20px);max-width:1240px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:22px;letter-spacing:.02em}
+.mk{width:28px;height:28px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center}
+.mk i{width:8px;height:8px;border-radius:50%;background:var(--dot)}
+nav .btn{min-height:44px;padding:0 18px;font-size:12px}
+</style>
+<nav>
+  <a class="brand" href="#top"><span class="mk"><i></i></span>Dotrine</a>
+  <a class="btn" href="https://www.instagram.com/thedotrine/">Follow @thedotrine</a>
+</nav>
+
+<style>
+.hero{text-align:center;padding-top:clamp(20px,4vw,48px)}
+.mark{width:min(340px,62vw);aspect-ratio:1;margin:0 auto clamp(28px,4vw,44px);display:block}
+.mark .ring{fill:none;stroke:var(--ink);stroke-width:3;stroke-dasharray:629;stroke-dashoffset:629;transform:rotate(-90deg);transform-origin:120px 120px;animation:draw 1.6s .5s cubic-bezier(.65,0,.35,1) forwards}
+.mark .core{fill:var(--dot);transform-origin:120px 120px;transform:scale(0);animation:pop .7s .1s cubic-bezier(.34,1.56,.64,1) forwards,breathe 4.8s 2.4s ease-in-out infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{to{transform:scale(1)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.hero h1{font-weight:300;font-style:italic;font-size:clamp(40px,7vw,72px);line-height:1.05;margin:0 0 18px;text-wrap:balance}
+.hero p.lead{max-width:34em;margin:0 auto 30px;font-size:clamp(17px,2vw,20px);color:var(--mute)}
+.when{margin-bottom:28px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+</style>
+<header class="band hero" id="top">
+  <svg class="mark" viewBox="0 0 240 240" aria-hidden="true"><circle class="ring" cx="120" cy="120" r="100"/><circle class="core" cx="120" cy="120" r="30"/></svg>
+  <p class="mono when" id="when">Starts 1 January</p>
+  <h1>A clearer state of mind<span class="stop">.</span></h1>
+  <p class="lead">One simple idea a day on focus, discipline and stillness, drawn as simply as possible.</p>
+  <div class="ctas"><a class="btn solid" href="https://www.instagram.com/thedotrine/">Follow on Instagram</a><a class="btn" href="#what">What is Dotrine?</a></div>
+</header>
+
+<style>
+.what h2,.days h2,.pod h2{font-weight:400;font-size:clamp(32px,4.4vw,46px);line-height:1.08;margin:0 0 10px;text-align:center;text-wrap:balance}
+.what .sub{text-align:center;color:var(--mute);margin:0 auto 40px;max-width:32em}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border-radius:18px;padding:28px 24px 30px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.stage{height:190px;width:100%;position:relative;display:grid;place-items:center;margin-bottom:18px;overflow:hidden}
+.card h3{font-weight:300;font-style:italic;font-size:26px;line-height:1.2;margin:0 0 10px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:820px){.trio{grid-template-columns:minmax(0,1fr);max-width:480px;margin:0 auto}}
+/* 1 · the name */
+.word{font-size:58px;line-height:1;white-space:nowrap;display:flex;align-items:baseline}
+.word .c{display:inline-block;overflow:visible;max-width:.5em;animation:cfall 7s infinite}
+.namedot{position:absolute;left:50%;top:146px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--dot);transform:scale(0);animation:npop 7s infinite}
+@keyframes cfall{0%,22%{transform:none;opacity:1;color:var(--ink);max-width:.5em}
+  30%{transform:translateY(-14px) rotate(-12deg);color:var(--dot)}
+  46%{transform:translate(2px,70px) rotate(-170deg) scale(.3);opacity:0;max-width:.5em}
+  56%,92%{transform:translate(2px,70px) scale(.3);opacity:0;max-width:0}
+  100%{transform:none;opacity:1;color:var(--ink);max-width:.5em}}
+@keyframes npop{0%,44%{transform:scale(0)}52%{transform:scale(1.25)}58%,90%{transform:scale(1)}96%,100%{transform:scale(0)}}
+/* 2 · a dot a day */
+.month{display:grid;grid-template-columns:repeat(7,18px);gap:10px 12px}
+.month i{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line);position:relative}
+.month i::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--ink);transform:scale(0);animation:fill 7s calc(var(--i) * .11s) infinite}
+.month i:last-child::after{background:var(--dot)}
+@keyframes fill{0%{transform:scale(0)}6%{transform:scale(1.2)}9%,72%{transform:scale(1)}80%,100%{transform:scale(0)}}
+/* 3 · less noise */
+.noise span{position:absolute;left:50%;top:50%;font:400 13px 'IBM Plex Mono',monospace;color:var(--mute);white-space:nowrap;animation:pull 7s infinite}
+@keyframes pull{0%{transform:translate(-50%,-50%) translate(var(--x),var(--y));opacity:0}
+  10%,38%{transform:translate(-50%,-50%) translate(var(--x),var(--y));opacity:.9}
+  58%{transform:translate(-50%,-50%) scale(.1);opacity:0}100%{opacity:0}}
+.noise b{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--dot);transform:scale(0);animation:npop2 7s infinite}
+.noise em{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;border:2px solid var(--ink);opacity:0;animation:ring 7s infinite}
+@keyframes npop2{0%,56%{transform:scale(0)}62%{transform:scale(1.25)}66%,92%{transform:scale(1)}100%{transform:scale(0)}}
+@keyframes ring{0%,64%{opacity:0;transform:scale(.6)}72%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+</style>
+<section class="band what" id="what">
+  <div class="wrap">
+    <h2>What is Dotrine?</h2>
+    <p class="sub">A doctrine is a set of ideas you live by. This one is built a dot at a time.</p>
+    <div class="trio">
+      <article class="card">
+        <div class="stage"><div class="word">Do<span class="c">c</span>trine</div><span class="namedot"></span></div>
+        <p class="mono" style="margin-bottom:10px">Doctrine − c = Dotrine</p>
+        <h3>A doctrine, one dot at a time<span class="stop">.</span></h3>
+        <p>Take the c out of doctrine and it falls into place as a single dot.</p>
+      </article>
+      <article class="card">
+        <div class="stage"><div class="month" id="month"></div></div>
+        <p class="mono" style="margin-bottom:10px">One a day</p>
+        <h3>Small enough to remember<span class="stop">.</span></h3>
+        <p>One idea each day, drawn so it lands in seconds. Every day, so they add up.</p>
+      </article>
+      <article class="card">
+        <div class="stage noise" id="noise"><em></em><b></b></div>
+        <p class="mono" style="margin-bottom:10px">Why</p>
+        <h3>Less noise. More clarity<span class="stop">.</span></h3>
+        <p>Most days are loud. Each idea is built to clear a little space, not add to the pile.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.days{text-align:center}
+.days .sub{color:var(--mute);margin:0 auto 36px;max-width:30em}
+.row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;max-width:980px;margin:0 auto}
+.day{display:flex;flex-direction:column;align-items:center;gap:10px}
+.day .o{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center}
+.day .o i{width:16px;height:16px;border-radius:50%;background:var(--dot)}
+.day small{font:12px/1.3 'IBM Plex Mono',monospace;color:var(--mute)}
+.first{margin:34px auto 0;font-style:italic;font-weight:300;font-size:clamp(24px,3vw,32px)}
+@media(max-width:700px){.row{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:22px}}
+</style>
+<section class="band days" id="days">
+  <div class="wrap">
+    <h2>The first twelve days</h2>
+    <p class="sub">№ 00 to № 11, one each morning from 1 January. Each one stays hidden until its day.</p>
+    <div class="row" id="row"></div>
+    <p class="first">№ 00 · A clearer state of mind<span class="stop">.</span></p>
+  </div>
+</section>
+
+<style>
+.pod{text-align:center}
+.pod p{color:var(--mute);max-width:30em;margin:0 auto}
+.wave{display:flex;gap:6px;justify-content:center;align-items:center;height:60px;margin:0 auto 22px}
+.wave i{width:5px;border-radius:3px;background:var(--line);height:calc(var(--h) * 1px);animation:wv 2.4s calc(var(--i) * .12s) ease-in-out infinite}
+.wave i.d{background:var(--dot)}
+@keyframes wv{50%{transform:scaleY(.45)}}
+footer{border-top:1px solid var(--line);padding:30px max(6vw,20px);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;max-width:1240px;margin:0 auto;color:var(--mute);font-size:15px}
+footer a{text-decoration:none}
+</style>
+<section class="band pod">
+  <div class="wave" id="wave"></div>
+  <h2>The Dotrine Podcast</h2>
+  <p>Longer conversations about the short ideas. Coming soon.</p>
+</section>
+<footer>
+  <a class="brand" href="#top"><span class="mk"><i></i></span>Dotrine</a>
+  <span>A clearer state of mind · <a href="https://www.instagram.com/thedotrine/">Instagram @thedotrine</a></span>
+  <span>© <span id="yr">2026</span> Dotrine</span>
+</footer>
+
+<script>
+{
+  const month = document.getElementById('month');
+  month.innerHTML = Array.from({length: 28}, (_, i) => `<i style="--i:${i}"></i>`).join('');
+
+  const words = ['deadlines','scroll','should','inbox','what if','unread','busy','later','compare','overthink','rush','news'];
+  const pos = [[-110,-62],[60,-70],[-40,-40],[105,-28],[-120,6],[20,4],[95,30],[-80,44],[10,64],[-20,-82],[120,70],[-125,78]];
+  const noise = document.getElementById('noise');
+  noise.insertAdjacentHTML('afterbegin', words.map((w, i) =>
+    `<span style="--x:${pos[i][0]}px;--y:${pos[i][1]}px;animation-delay:${(i * .05).toFixed(2)}s">${w}</span>`).join(''));
+
+  const row = document.getElementById('row');
+  const now = new Date(); const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  row.innerHTML = Array.from({length: 12}, (_, i) => {
+    const d = new Date(2027, 0, 1 + i);
+    const open = today >= d;
+    const lab = d.toLocaleDateString('en-GB', {day: 'numeric', month: 'short'});
+    return `<div class="day"><span class="o">${open ? '<i></i>' : ''}</span><small>№ ${String(i).padStart(2, '0')}<br>${lab}</small></div>`;
+  }).join('');
+
+  const launch = new Date(2027, 0, 1);
+  const days = Math.round((launch - today) / 864e5);
+  const when = document.getElementById('when');
+  if (days > 1) when.textContent = `Starts 1 January · ${days} days to go`;
+  else if (days === 1) when.textContent = 'Starts tomorrow';
+  else when.textContent = 'Out now · one idea a day';
+
+  document.getElementById('wave').innerHTML = [14,26,40,22,52,30,18,44,60,34,20,38,26,48,16].map((h, i) =>
+    `<i class="${i === 8 ? 'd' : ''}" style="--h:${h};--i:${i}"></i>`).join('');
+
+  document.getElementById('yr').textContent = String(now.getFullYear());
+
+}
+</script>
+</body>
+</html>
